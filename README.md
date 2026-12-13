@@ -226,9 +226,7 @@ medimate/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Raghavv1206/Medimate-AI.git
-   cd Medimate-AI
-   ```
+   
 
 2. **Navigate to the backend directory:**
    ```bash
@@ -370,21 +368,6 @@ Invoke-RestMethod -Method Post -Uri "http://localhost:8000/api/whatsapp/webhook/
 ```
 > **Result:** Dose is marked as `skipped`, and an immediate caretaker alert is queued in `EscalationLog`.
 
----
-
-## 👥 The Team
-
-MediMate AI was built during an intensive agile sprint by a dedicated multidisciplinary engineering team:
-
-| Name | Role | Responsibilities |
-| :--- | :--- | :--- |
-| **Suryansh** | **Backend Engineer** | Core REST CRUD, 5-Factor Deterministic Risk Engine, Database Schema & Business Logic |
-| **Raghav** | **Backend Integration** | Meta WhatsApp Cloud API, Two-Way Webhook Pipeline, Twilio Voice Telephony & OpenRouter LLM |
-| **Parth** | **UI/UX Designer** | High-Contrast Design System, Elderly Accessibility & Patient Experience Design |
-| **Shreyansh** | **Frontend Engineer** | React 19 Client, Dynamic Adherence Rings, Telemetry Portals & State Management |
-| **Sanskar** | **Testing & QA Lead** | Edge Case Validation, Timezone Normalization, Async Retries & Quality Assurance |
-
----
 
 ## 🗺️ Roadmap & Scalability
 
