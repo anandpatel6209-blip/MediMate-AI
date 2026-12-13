@@ -1,0 +1,22 @@
+{
+  "venvPath": ".",
+  "venv": "venv",
+  "extraPaths": ["."],
+  "include": [
+    "apps",
+    "config",
+    "scheduler",
+    "services"
+  ],
+  "exclude": [
+    "**/migrations"
+  ],
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows",
+  "reportMissingImports": "warning",
+  "reportMissingModuleSource": "none",
+  "reportAttributeAccessIssue": "none",
+  "reportIncompatibleMethodOverride": "none",
+  "reportOperatorIssue": "none",
+  "reportAssignmentType": "none"
+}
